@@ -6,6 +6,7 @@ import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
 import { ConsentCheckbox } from '@/components/legal/consent-checkbox'
 import { Loader2, CheckCircle, ArrowRight } from 'lucide-react'
+import { trackLead } from '@/lib/analytics'
 import { useRouter } from 'next/navigation'
 
 interface SubdivisionLeadFormProps {
@@ -63,6 +64,7 @@ export function SubdivisionLeadForm({
       })
 
       if (!res.ok) throw new Error('Submission failed')
+      trackLead({ source: 'subdivision-page', page: sourcePage })
       router.push(`/thank-you?name=${encodeURIComponent(name)}&source=subdivision-page`)
     } catch {
       alert('There was an error submitting your information. Please call us at (661) 451-7200.')

@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from '@/components/ui/button'
+import { trackLead, trackToolComplete } from '@/lib/analytics'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { ArrowRight, ArrowLeft, CheckCircle, DollarSign, AlertCircle, HelpCircle } from 'lucide-react'
@@ -117,6 +118,8 @@ export function DPACheckerClient() {
       // Non-blocking
     }
 
+    trackLead({ source: 'dpa-checker', eligible_programs: likelyCount })
+    trackToolComplete('dpa-checker', { eligible_programs: likelyCount })
     setSubmitting(false)
     setStep('results')
   }

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { motion, useSpring, useTransform, useMotionValue } from 'framer-motion'
+import { trackToolComplete } from '@/lib/analytics'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -154,6 +155,7 @@ export function BuyingPowerCalculator() {
     const calculationResult = calculateMaxPurchasePrice(inputs)
     setResult(calculationResult)
     setShowResults(true)
+    trackToolComplete('buying-power')
     setTimeout(() => {
       document.getElementById('results')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     }, 100)

@@ -9,6 +9,7 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Download, CheckCircle2, Loader2 } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { trackLead, trackFileDownload } from '@/lib/analytics'
 
 const downloadFormSchema = z.object({
   firstName: z.string().min(1, 'First name is required'),
@@ -62,6 +63,7 @@ export function ResourceDownloadForm({ resourceId, resourceTitle }: ResourceDown
 
       // Show success state
       setDownloadReady(true)
+      trackLead({ source: 'resource-download', resource: resourceId })
 
       toast({
         title: 'Success!',
@@ -70,6 +72,7 @@ export function ResourceDownloadForm({ resourceId, resourceTitle }: ResourceDown
 
       // Auto-trigger download after a brief moment
       setTimeout(() => {
+        trackFileDownload(`/downloads/${resourceId}.pdf`)
         window.open(`/downloads/${resourceId}.pdf`, '_blank')
       }, 1000)
     } catch (error) {
@@ -95,7 +98,10 @@ export function ResourceDownloadForm({ resourceId, resourceTitle }: ResourceDown
           Your download should start automatically. If it doesn&apos;t, click the button below.
         </p>
         <Button
-          onClick={() => window.open(`/downloads/${resourceId}.pdf`, '_blank')}
+          onClick={() => {
+            trackFileDownload(`/downloads/${resourceId}.pdf`)
+            window.open(`/downloads/${resourceId}.pdf`, '_blank')
+          }}
           size="lg"
           className="w-full bg-navy-700 hover:bg-navy-800"
         >

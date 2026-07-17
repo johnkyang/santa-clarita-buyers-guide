@@ -10,6 +10,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { ConsentCheckbox } from '@/components/legal/consent-checkbox';
 import { Loader2, CheckCircle } from 'lucide-react';
+import { trackLead } from '@/lib/analytics';
 import { useRouter } from 'next/navigation';
 
 const formSchema = z.object({
@@ -85,6 +86,7 @@ export function LeadCaptureForm({
 
       if (!response.ok) throw new Error('Submission failed');
 
+      trackLead({ source });
       router.push(`/thank-you?name=${encodeURIComponent(data.name)}&source=${source}`);
 
     } catch (error) {
