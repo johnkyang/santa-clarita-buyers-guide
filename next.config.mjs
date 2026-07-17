@@ -39,6 +39,12 @@ const nextConfig = {
         destination: '/down-payment-assistance',
         statusCode: 301,
       },
+      {
+        // Retired stale Jan-2025 market report → consolidate onto the live market hub.
+        source: '/blog/santa-clarita-market-report-january-2025',
+        destination: '/santa-clarita-real-estate-market',
+        statusCode: 301,
+      },
     ];
   },
 
