@@ -7,6 +7,7 @@ import { CheckCircle2, DollarSign, Home } from 'lucide-react'
 import { CalHFADFASection } from '@/components/shared/calhfa-dfa-section'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/down-payment-assistance' },
   title: 'Down Payment Assistance Programs Santa Clarita (2025) | CalHFA, GSFA & More',
   description:
     'Complete guide to down payment assistance programs for Santa Clarita home buyers. CalHFA MyHome, CalHFA ZIP, GSFA DPA, GSFA AccessZero programs explained with examples.',

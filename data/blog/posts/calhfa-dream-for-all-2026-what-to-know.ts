@@ -214,7 +214,7 @@ If the lottery doesn't select you, don't give up! You have options:
 - **CalHFA Official Site**: calhfa.ca.gov
 - **Santa Clarita Lender Directory**: [Contact us](/contact)
 - **Income Limits**: [View current limits](/down-payment-assistance)
-- **First-Time Buyer Guide**: [Complete guide](/guides/first-time-buyer)
+- **First-Time Buyer Guide**: [Complete guide](/first-time-buyer-guide)
 
 ## Conclusion
 

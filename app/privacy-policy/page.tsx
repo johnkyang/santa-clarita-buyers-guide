@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy-policy' },
   title: 'Privacy Policy | Santa Clarita Buyers Guide',
   description: 'Privacy policy for Santa Clarita Buyers Guide',
 };

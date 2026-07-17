@@ -6,6 +6,7 @@ import { PreApprovalBenefits } from '@/components/lender/pre-approval-benefits';
 import { LenderCTA } from '@/components/lender/lender-cta';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/get-pre-approved' },
   title: 'Get Pre-Approved for Your Santa Clarita Home | $500 Closing Credit',
   description: 'Get pre-approved with John Yang at loanDepot. Expert mortgage guidance for Santa Clarita home buyers. Receive $500 closing costs credit when you mention SantaClaritaBuyersGuide.com',
   keywords: [

@@ -46,6 +46,7 @@ export async function generateMetadata({ params }: SubdivisionPageProps): Promis
   }
 
   return {
+    alternates: { canonical: `/neighborhoods/${params.slug}/${params.subdivision}` },
     title: `${subdivision.name} ${subdivision.parentNeighborhoodName} | Complete Neighborhood Guide`,
     description: subdivision.metaDescription,
     keywords: subdivision.keywords,

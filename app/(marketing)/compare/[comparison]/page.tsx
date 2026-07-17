@@ -32,6 +32,7 @@ export async function generateMetadata({
   }
 
   return {
+    alternates: { canonical: `/compare/${slug}` },
     title: comparisonData.title,
     description: comparisonData.metaDescription,
     openGraph: {

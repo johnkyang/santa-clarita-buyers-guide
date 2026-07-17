@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { HomeClient } from './home-client'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/' },
   title: 'Santa Clarita Home Buyers Guide | Neighborhoods, New Construction & More',
   description:
     'Your comprehensive guide to buying a home in Santa Clarita. Explore 6 neighborhoods, learn about new construction vs resale, 55+ communities, and reverse mortgages.',

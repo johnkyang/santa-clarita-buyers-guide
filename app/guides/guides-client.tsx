@@ -37,7 +37,7 @@ const GUIDES: Guide[] = [
   },
   {
     slug: 'first-time-buyer',
-    href: '/guides/first-time-buyer',
+    href: '/first-time-buyer-guide',
     title: 'First-Time Home Buyer Deep Dive',
     description: 'Complete guide with live affordability calculator and down payment assistance programs.',
     tag: 'Interactive Guide',

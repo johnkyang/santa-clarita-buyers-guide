@@ -18,6 +18,7 @@ import {
 } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/resources' },
   title: 'Free Home Buying Resources & Downloads | Santa Clarita Buyers Guide',
   description: 'Download free checklists, guides, worksheets, and market reports for Santa Clarita home buyers. Expert resources to help you through every step of the home buying process.',
   keywords: [

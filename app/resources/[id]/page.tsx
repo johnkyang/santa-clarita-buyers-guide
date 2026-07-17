@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: ResourcePageProps): Promise<M
   }
 
   return {
+    alternates: { canonical: `/resources/${params.id}` },
     title: `${resource.title} - Free Download | Santa Clarita Buyers Guide`,
     description: resource.description,
     keywords: resource.tags,

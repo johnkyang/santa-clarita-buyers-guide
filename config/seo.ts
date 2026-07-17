@@ -1,6 +1,23 @@
 import { Metadata } from 'next'
 import { siteConfig } from './site'
 
+// Derive the OG image MIME type from its file extension so the declared
+// `type` can never drift from the actual asset (previous bug: .jpg declared as image/png).
+const ogImageType = siteConfig.ogImage.endsWith('.png')
+  ? 'image/png'
+  : siteConfig.ogImage.endsWith('.webp')
+    ? 'image/webp'
+    : 'image/jpeg'
+
+/**
+ * Sitewide default metadata. Applied in app/layout.tsx and inherited by every route.
+ *
+ * IMPORTANT: this default intentionally does NOT set `alternates.canonical`.
+ * A shared canonical here (previously `siteConfig.url`) made every page canonicalize
+ * to the homepage, which drops all other pages from Google's index. Each page must
+ * declare its own self-referencing canonical — use `pageMetadata({ path })` below,
+ * or set `alternates: { canonical: '<route>' }` directly.
+ */
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
@@ -8,26 +25,6 @@ export const defaultMetadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
-  keywords: [
-    'Santa Clarita real estate',
-    'Valencia homes',
-    'Newhall properties',
-    'Saugus real estate',
-    'Canyon Country homes',
-    'Stevenson Ranch',
-    'Castaic properties',
-    'Santa Clarita neighborhoods',
-    'new construction Santa Clarita',
-    'Santa Clarita buyer guide',
-    'Santa Clarita home buying',
-    '55+ communities Santa Clarita',
-    'reverse mortgage Santa Clarita',
-    'CalHFA Dream For All',
-    'down payment assistance California',
-    'first-time home buyer Santa Clarita',
-    'Santa Clarita real estate agent',
-    'homes for sale Santa Clarita',
-  ],
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
   publisher: 'Kailei Media',
@@ -43,11 +40,13 @@ export const defaultMetadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
+        // TODO(DATA): /public/images/og-image.jpg does not exist yet — add a real
+        // 1200x630 branded asset. Until then this URL 404s in social/OG previews.
         url: siteConfig.ogImage,
         width: 1200,
         height: 630,
         alt: `${siteConfig.name} - Your Guide to Santa Clarita Real Estate`,
-        type: 'image/png',
+        type: ogImageType,
       },
     ],
   },
@@ -71,11 +70,28 @@ export const defaultMetadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  alternates: {
-    canonical: siteConfig.url,
-  },
+  // Real token comes from the NEXT_PUBLIC_GSC_VERIFICATION env var (set in Vercel).
+  // When unset, Next.js simply omits the tag instead of shipping a placeholder.
   verification: {
-    google: 'verification_token_here',
-    // Add your actual verification tokens when ready
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
   },
+}
+
+/**
+ * Build per-page metadata with a self-referencing canonical.
+ *
+ * `path` is the route (e.g. '/neighborhoods' or `/blog/${slug}`). Because
+ * `metadataBase` is set, a relative canonical resolves to the absolute page URL.
+ * Any field passed in (title, description, openGraph, etc.) is preserved; canonical
+ * and openGraph.url default to `path` but can be overridden by the caller.
+ */
+export function pageMetadata(
+  meta: Metadata & { path: string }
+): Metadata {
+  const { path, openGraph, alternates, ...rest } = meta
+  return {
+    ...rest,
+    alternates: { canonical: path, ...(alternates ?? {}) },
+    openGraph: { url: path, ...(openGraph ?? {}) },
+  }
 }

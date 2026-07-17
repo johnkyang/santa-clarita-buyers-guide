@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!category) return {}
 
   return {
+    alternates: { canonical: `/blog/category/${params.category}` },
     title: `${category.name} | Santa Clarita Real Estate Blog`,
     description: category.description,
   }

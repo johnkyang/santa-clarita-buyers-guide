@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/buyers' },
   title: 'Santa Clarita Buyer Guides | First-Time, Move-Up, Senior & Investor Resources',
   description:
     'Complete buyer guides for all types of Santa Clarita homebuyers. First-time buyer programs, move-up strategies, 55+ communities, and investment property analysis. Find the perfect Santa Clarita neighborhood for your situation.',

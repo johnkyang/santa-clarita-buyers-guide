@@ -39,6 +39,7 @@ export async function generateMetadata({ params }: NeighborhoodPageProps): Promi
   }
 
   return {
+    alternates: { canonical: `/neighborhoods/${neighborhood.slug}` },
     title: `${neighborhood.name} Community Guide`,
     description: neighborhood.metaDescription,
     keywords: neighborhood.keywords,

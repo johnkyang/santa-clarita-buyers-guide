@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge'
 import { neighborhoodComparisons } from '@/data/comparisons/neighborhood-comparisons'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/compare' },
   title: 'Santa Clarita Neighborhood Comparisons | Compare Communities Side-by-Side',
   description:
     'Compare Santa Clarita neighborhoods side-by-side. Valencia vs Stevenson Ranch, Saugus vs Canyon Country, and more. Find the perfect community for your family with detailed price, school, and amenity comparisons.',

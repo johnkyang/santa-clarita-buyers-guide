@@ -11,6 +11,7 @@ import { RelatedNeighborhoods } from '@/components/shared/related-neighborhoods'
 import { Home, DollarSign } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/guides/new-construction' },
   title: newConstructionGuide.title,
   description: newConstructionGuide.metaDescription,
   keywords: newConstructionGuide.keywords,
@@ -97,7 +98,7 @@ export default function NewConstructionGuidePage() {
           {
             title: 'First-Time Home Buyer Guide',
             description: 'Complete roadmap for first-time buyers including affordability calculators and down payment assistance programs',
-            href: '/guides/first-time-buyer',
+            href: '/first-time-buyer-guide',
             icon: <Home className="h-5 w-5 text-white" />,
           },
           {

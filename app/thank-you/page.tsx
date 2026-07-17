@@ -3,6 +3,7 @@ import { CheckCircle, Home, BookOpen, Phone, Mail } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/thank-you' },
   title: 'Thank You | Santa Clarita Buyers Guide',
   description: 'Thank you for your interest in Santa Clarita real estate.',
   robots: {
