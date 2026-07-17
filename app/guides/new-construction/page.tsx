@@ -6,6 +6,7 @@ import { GuideFAQs } from '@/components/guides/guide-faqs'
 import { ScheduleTourCTA } from '@/components/shared/schedule-tour-cta'
 import { Breadcrumbs } from '@/components/shared/breadcrumbs'
 import { ArticleSchema } from '@/components/shared/article-schema'
+import { ReviewerByline } from '@/components/shared/reviewer-byline'
 import { RelatedGuides } from '@/components/shared/related-guides'
 import { RelatedNeighborhoods } from '@/components/shared/related-neighborhoods'
 import { Home, DollarSign } from 'lucide-react'
@@ -26,6 +27,7 @@ export default function NewConstructionGuidePage() {
         keywords={newConstructionGuide.keywords}
         datePublished="2025-01-01T00:00:00Z"
         dateModified={new Date().toISOString()}
+        reviewedBy
       />
       <GuideHero guide={newConstructionGuide} />
 
@@ -115,6 +117,10 @@ export default function NewConstructionGuidePage() {
           },
         ]}
       />
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-4">
+        <ReviewerByline />
+      </div>
+
 
       {/* CTA Section */}
       <ScheduleTourCTA

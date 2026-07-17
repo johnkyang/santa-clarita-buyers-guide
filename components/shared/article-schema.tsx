@@ -16,6 +16,7 @@ interface ArticleSchemaProps {
   authorName?: string
   keywords?: string[]
   url?: string
+  reviewedBy?: boolean
 }
 
 export function ArticleSchema(props: ArticleSchemaProps) {

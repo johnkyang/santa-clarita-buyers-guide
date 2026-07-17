@@ -5,6 +5,8 @@ import { Separator } from '@/components/ui/separator'
 import Link from 'next/link'
 import { CheckCircle2, DollarSign, Home } from 'lucide-react'
 import { CalHFADFASection } from '@/components/shared/calhfa-dfa-section'
+import { ReviewerByline } from '@/components/shared/reviewer-byline'
+import { johnYang } from '@/data/authors'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/down-payment-assistance' },
@@ -37,6 +39,17 @@ export default function DownPaymentAssistancePage() {
             },
             datePublished: '2025-01-01',
             dateModified: new Date().toISOString(),
+            reviewedBy: {
+              '@type': 'Person',
+              name: johnYang.name,
+              jobTitle: johnYang.jobTitle,
+              url: `https://santaclaritabuyersguide.com${johnYang.profileUrl}`,
+              identifier: {
+                '@type': 'PropertyValue',
+                propertyID: 'NMLS',
+                value: johnYang.nmls,
+              },
+            },
           }),
         }}
       />
@@ -499,6 +512,8 @@ export default function DownPaymentAssistancePage() {
           </div>
 
           <Separator className="my-12" />
+
+          <ReviewerByline className="mb-12" />
 
           {/* CTAs */}
           <div className="rounded-lg bg-gradient-to-r from-primary to-primary/60 p-8 text-white">
