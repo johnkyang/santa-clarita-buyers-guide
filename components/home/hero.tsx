@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { Calculator, Compass, ChevronDown } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { useCallback } from 'react'
+import { siteStats } from '@/config/site'
 
 const TRUST_PILLS = [
   '100% Free Resource',
@@ -12,8 +13,8 @@ const TRUST_PILLS = [
 ]
 
 const STATS = [
-  { icon: 'location_city', value: '6', label: 'Neighborhoods Analyzed', desc: 'Valencia, Newhall, Saugus, Canyon Country, Stevenson Ranch & Castaic.' },
-  { icon: 'menu_book', value: '4', label: 'Free Buyer Guides', desc: 'First-time buyers, VA loans, FHA, and move-up buyer guides included.' },
+  { icon: 'location_city', value: `${siteStats.neighborhoods}`, label: 'Neighborhoods Analyzed', desc: 'Valencia, Newhall, Saugus, Canyon Country, Stevenson Ranch & Castaic.' },
+  { icon: 'menu_book', value: `${siteStats.guides}`, label: 'Free Buyer Guides', desc: 'First-time buyers, VA loans, FHA, and move-up buyer guides included.' },
   { icon: 'payments', value: '$0', label: 'Cost to You. Ever.', desc: 'Free tools, free data, free guidance. No hidden fees, no obligation.' },
 ]
 
