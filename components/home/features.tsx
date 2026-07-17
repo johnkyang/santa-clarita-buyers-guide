@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { Building2, Users, TrendingUp, Shield } from 'lucide-react'
 import { AnimatedSection } from '@/components/shared/animated-section'
 
@@ -33,7 +34,7 @@ const features = [
     title: 'Expert Guidance',
     description:
       'Get comprehensive information on reverse mortgages, financing, and buyer protections.',
-    image: 'https://images.unsplash.com/photo-1554224311-beee4porches6c?q=80&w=800',
+    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800',
     gradient: 'from-amber-500/90 to-orange-600/90',
   },
 ]
@@ -58,10 +59,13 @@ export function Features() {
             return (
               <AnimatedSection key={feature.title} delay={index * 0.1} className="w-full">
                 <div className="group relative h-[400px] rounded-3xl overflow-hidden shadow-premium hover:shadow-premium-lg transition-all duration-500 hover:scale-105 cursor-pointer">
-                  {/* Background Image */}
-                  <div
-                    className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                    style={{ backgroundImage: `url('${feature.image}')` }}
+                  {/* Background Image (below the fold → lazy-loaded, AVIF/WebP, sized) */}
+                  <Image
+                    src={feature.image}
+                    alt=""
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
 
                   {/* Gradient Overlay */}

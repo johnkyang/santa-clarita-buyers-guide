@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { MapPin, TrendingUp } from 'lucide-react'
 import type { Neighborhood } from '@/types/neighborhood'
 
@@ -16,14 +17,13 @@ export function NeighborhoodCard({ neighborhood }: NeighborhoodCardProps) {
     <Link href={`/neighborhoods/${neighborhood.slug}`} className="group block">
       <div className="relative h-[500px] rounded-3xl overflow-hidden shadow-premium hover:shadow-premium-lg transition-all duration-500 hover:scale-[1.02]">
 
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-          style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200')`,
-          }}
-          role="img"
-          aria-label={`${neighborhood.name} neighborhood in Santa Clarita`}
+        {/* Background Image (lazy-loaded, AVIF/WebP, sized) */}
+        <Image
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200"
+          alt={`${neighborhood.name} neighborhood in Santa Clarita`}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          className="object-cover transition-transform duration-700 group-hover:scale-110"
         />
 
         {/* Gradient Overlay */}

@@ -54,8 +54,22 @@ export default function RootLayout({
         {/* Canonical URLs are set per-page via each route's metadata (see config/seo.ts
             pageMetadata). A hardcoded sitewide canonical here previously pointed every
             page at the homepage and de-indexed the rest of the site. */}
-        {/* Material Symbols for calculator icons */}
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+        {/* Material Symbols (calculator/icon font) loaded non-render-blocking:
+            injected via script so it never blocks first paint; <noscript> fallback
+            for no-JS. `display=swap` avoids invisible-text while it loads. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap';document.head.appendChild(l);})();",
+          }}
+        />
+        <noscript>
+          {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+          <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+            rel="stylesheet"
+          />
+        </noscript>
         <LocalBusinessStructuredData />
         <WebsiteStructuredData />
       </head>
