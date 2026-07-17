@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import { FirstTimeBuyerGuideClient } from './first-time-buyer-guide-client'
+import { ArticleSchema } from '@/components/shared/article-schema'
+import { ReviewerByline } from '@/components/shared/reviewer-byline'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/first-time-buyer-guide' },
@@ -22,5 +24,17 @@ export const metadata: Metadata = {
 }
 
 export default function FirstTimeBuyerGuidePage() {
-  return <FirstTimeBuyerGuideClient />
+  return (
+    <>
+      <ArticleSchema
+        headline="First-Time Home Buyer Guide — Santa Clarita"
+        description="The complete step-by-step guide to buying your first home in Santa Clarita."
+        reviewedBy
+      />
+      <FirstTimeBuyerGuideClient />
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        <ReviewerByline />
+      </div>
+    </>
+  )
 }

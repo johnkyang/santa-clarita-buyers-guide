@@ -10,6 +10,16 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Calendar, Clock, User, ArrowRight, Share2 } from 'lucide-react'
 import { MarkdownContent } from '@/components/blog/markdown-content'
+import { ReviewerByline } from '@/components/shared/reviewer-byline'
+
+// Categories whose posts are mortgage/financial YMYL content and get a
+// credentialed reviewer byline + reviewedBy schema.
+const FINANCIAL_CATEGORIES = new Set([
+  'market-updates',
+  'buying-tips',
+  'first-time-buyers',
+  'down-payment-assistance',
+])
 
 interface BlogPostPageProps {
   params: {
@@ -70,6 +80,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
         datePublished={post.publishedDate}
         dateModified={post.updatedDate || post.publishedDate}
         authorName={post.author}
+        reviewedBy={FINANCIAL_CATEGORIES.has(post.category)}
       />
       {post.faqs && post.faqs.length > 0 && (
         <FAQJsonLd faqs={post.faqs.map((f) => ({ question: f.question, answer: f.answer }))} />
@@ -177,6 +188,9 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
               </Button>
             </div>
           </div>
+
+          {/* Credentialed reviewer (financial/YMYL posts) */}
+          {FINANCIAL_CATEGORIES.has(post.category) && <ReviewerByline className="mt-8" />}
         </div>
       </article>
 

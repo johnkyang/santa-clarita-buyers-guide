@@ -1,4 +1,34 @@
 import { siteConfig } from '@/config/site'
+import { johnYang, type Reviewer } from '@/data/authors'
+
+// ============================================
+// 0. Person Schema (content reviewer — E-E-A-T)
+// ============================================
+export function generatePersonSchema(reviewer: Reviewer = johnYang) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${siteConfig.url}/about#${reviewer.slug}`,
+    name: reviewer.name,
+    jobTitle: reviewer.jobTitle,
+    description: reviewer.bio,
+    url: `${siteConfig.url}${reviewer.profileUrl}`,
+    worksFor: {
+      '@type': 'Organization',
+      name: reviewer.company,
+      ...(reviewer.companyUrl && { url: reviewer.companyUrl }),
+    },
+    knowsAbout: reviewer.specialties,
+    ...(reviewer.nmls && {
+      identifier: {
+        '@type': 'PropertyValue',
+        propertyID: 'NMLS',
+        value: reviewer.nmls,
+      },
+    }),
+    ...(reviewer.headshot && { image: `${siteConfig.url}${reviewer.headshot}` }),
+  }
+}
 
 /**
  * Centralized Schema.org structured data utilities
@@ -268,6 +298,8 @@ export interface ArticleSchemaProps {
   authorName?: string
   keywords?: string[]
   url?: string
+  /** When true, adds a `reviewedBy` credentialed reviewer (Person) for YMYL trust. */
+  reviewedBy?: boolean
 }
 
 export function generateArticleSchema(props: ArticleSchemaProps) {
@@ -286,6 +318,17 @@ export function generateArticleSchema(props: ArticleSchemaProps) {
       name: props.authorName || siteConfig.name,
       url: baseUrl,
     },
+    ...(props.reviewedBy && {
+      reviewedBy: {
+        '@type': 'Person',
+        name: johnYang.name,
+        jobTitle: johnYang.jobTitle,
+        url: `${baseUrl}${johnYang.profileUrl}`,
+        ...(johnYang.nmls && {
+          identifier: { '@type': 'PropertyValue', propertyID: 'NMLS', value: johnYang.nmls },
+        }),
+      },
+    }),
     publisher: {
       '@type': 'Organization',
       name: 'Kailei Media',
