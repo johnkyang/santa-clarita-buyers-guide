@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from '@/components/ui/button'
+import { trackLead, trackToolComplete } from '@/lib/analytics'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { ArrowRight, ArrowLeft, MapPin, CheckCircle, Compass } from 'lucide-react'
@@ -92,6 +93,8 @@ export function QuizClient() {
       // Non-blocking — show results regardless
     }
 
+    trackLead({ source: 'neighborhood-quiz', top_match: top3[0] })
+    trackToolComplete('neighborhood-quiz', { top_match: top3[0] })
     setSubmitting(false)
     setStep('results')
   }

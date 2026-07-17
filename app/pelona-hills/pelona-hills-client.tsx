@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { Phone, CheckCircle, Loader2 } from 'lucide-react'
+import { trackLead } from '@/lib/analytics'
 
 export function PelonaHillsLeadForm() {
   const [name, setName] = useState('')
@@ -35,6 +36,7 @@ export function PelonaHillsLeadForm() {
         }),
       })
       if (!res.ok) throw new Error('Submission failed')
+      trackLead({ source: 'pelona-hills' })
       setSubmitted(true)
     } catch {
       setError('Something went wrong. Please try again or call (818) 445-6354.')

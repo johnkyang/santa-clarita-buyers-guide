@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { leadFormSchema, type LeadFormData } from '@/lib/validations/lead-form'
+import { trackLead } from '@/lib/analytics'
 import { TIMELINES, BUYER_TYPES, BEDROOM_OPTIONS, NEIGHBORHOODS } from '@/lib/constants'
 import { Button } from '@/components/ui/button'
 import {
@@ -65,6 +66,8 @@ export function LeadForm({ onSuccess }: LeadFormProps) {
         const error = await response.json()
         throw new Error(error.message || 'Failed to submit form')
       }
+
+      trackLead({ source: 'lead-form' })
 
       toast({
         title: 'Success!',
