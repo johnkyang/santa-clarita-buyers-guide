@@ -128,7 +128,7 @@ export const newhall: Neighborhood = {
     {
       question: 'What are the average home prices in Newhall, CA?',
       answer:
-        'Newhall offers exceptional value with home prices ranging from $350,000 for condos to $950,000 for larger single-family homes. Single-family homes typically range from $550,000 to $950,000 (median $700,000), townhomes from $450,000 to $650,000 (median $550,000), and condos from $350,000 to $550,000 (median $450,000) as of January 2025. Newhall homes are typically $100,000-$250,000 less expensive than comparable Valencia properties while offering significantly more character, history, and walkability—making it ideal for first-time buyers and those seeking authentic community over cookie-cutter developments.',
+        'Newhall offers exceptional value with home prices ranging from $350,000 for condos to $950,000 for larger single-family homes. Single-family homes typically range from $550,000 to $950,000, townhomes from $450,000 to $650,000, and condos from $350,000 to $550,000. Newhall homes are typically $100,000-$250,000 less expensive than comparable Valencia properties while offering significantly more character, history, and walkability—making it ideal for first-time buyers and those seeking authentic community over cookie-cutter developments.',
     },
     {
       question: 'How are the schools in Newhall?',

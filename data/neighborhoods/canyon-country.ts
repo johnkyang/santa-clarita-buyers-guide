@@ -134,7 +134,7 @@ export const canyonCountry: Neighborhood = {
     {
       question: 'What are the average home prices in Canyon Country, CA?',
       answer:
-        'Canyon Country offers Santa Clarita\'s best affordability and space value with home prices ranging from $350,000 for condos to $1.5M+ for equestrian estates. Single-family homes typically range from $550,000 to $1.1M (median $750,000), townhomes from $450,000 to $650,000 (median $550,000), and condos from $350,000 to $550,000 (median $450,000) as of January 2025. Canyon Country homes are typically $200,000-$400,000 less expensive than comparable west-side properties while offering significantly larger lots (10,000-20,000+ sq ft common), more house square footage, and room for pools, RVs, boats, and outdoor living that Valencia buyers can only dream about.',
+        'Canyon Country offers Santa Clarita\'s best affordability and space value with home prices ranging from $350,000 for condos to $1.5M+ for equestrian estates. Single-family homes typically range from $550,000 to $1.1M, townhomes from $450,000 to $650,000, and condos from $350,000 to $550,000. Canyon Country homes are typically $200,000-$400,000 less expensive than comparable west-side properties while offering significantly larger lots (10,000-20,000+ sq ft common), more house square footage, and room for pools, RVs, boats, and outdoor living that Valencia buyers can only dream about.',
     },
     {
       question: 'How are the schools in Canyon Country?',

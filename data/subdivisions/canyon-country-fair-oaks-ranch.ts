@@ -20,7 +20,7 @@ Canyon High School (8/10) serves as the neighborhood high school, and the commun
   quickFacts: {
     location: 'Canyon Country, Santa Clarita',
     hoaFee: '$45–$90/month (minimal)',
-    medianPrice: '$760,000 (January 2025)',
+    medianPrice: '$760,000',
     lotSizes: '6,000 – 10,000 sq ft',
     homeSizes: '1,900 – 3,500 sq ft',
   },

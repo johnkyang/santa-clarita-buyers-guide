@@ -88,7 +88,7 @@ Pelona Hills is a 119-home single-family community on a hilltop setting with 360
 - Mello-Roos: **None**
 - HOA: Yes (private streets + common area landscaping)
 - Style: Early California architecture by Bassenian Lagoni Architects
-- Grand Opening: March 28, 2026
+- Status: Now selling
 - Address: 28926 Sand Canyon Rd, Santa Clarita, CA 91387
 - Near Vista Canyon Metrolink station and Sand Canyon Village retail
 

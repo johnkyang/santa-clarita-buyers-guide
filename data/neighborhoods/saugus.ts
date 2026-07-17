@@ -134,7 +134,7 @@ export const saugus: Neighborhood = {
     {
       question: 'What are the average home prices in Saugus, CA?',
       answer:
-        'Saugus offers Santa Clarita\'s best value with home prices ranging from $380,000 for condos to $1.2M for larger single-family homes. Single-family homes typically range from $600,000 to $1.2M (median $800,000), townhomes from $480,000 to $700,000 (median $590,000), and condos from $380,000 to $580,000 (median $480,000) as of January 2025. Saugus homes are typically $150,000-$300,000 less expensive than comparable Valencia or Stevenson Ranch properties while delivering award-winning schools, mature neighborhoods with larger lots, and excellent community amenities—making it the smart choice for value-conscious families who refuse to overpay.',
+        'Saugus offers Santa Clarita\'s best value with home prices ranging from $380,000 for condos to $1.2M for larger single-family homes. Single-family homes typically range from $600,000 to $1.2M, townhomes from $480,000 to $700,000, and condos from $380,000 to $580,000. Saugus homes are typically $150,000-$300,000 less expensive than comparable Valencia or Stevenson Ranch properties while delivering award-winning schools, mature neighborhoods with larger lots, and excellent community amenities—making it the smart choice for value-conscious families who refuse to overpay.',
     },
     {
       question: 'How are the schools in Saugus?',

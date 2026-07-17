@@ -723,7 +723,7 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
                 <div>
                   <span className="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-400/40 text-amber-300 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">
                     <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-                    New Construction · Grand Opening March 28, 2026
+                    New Construction · Now Selling in Sand Canyon
                   </span>
                   <h2 className="text-3xl font-bold text-white mb-3">
                     Pelona Hills is Now Open in Sand Canyon

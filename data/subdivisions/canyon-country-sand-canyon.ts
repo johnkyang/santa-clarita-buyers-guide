@@ -20,7 +20,7 @@ Sand Canyon Country Club anchors the western end of the corridor, providing 18 h
   quickFacts: {
     location: 'Canyon Country / Sand Canyon, Santa Clarita',
     hoaFee: '$0–$120/month (varies by section)',
-    medianPrice: '$875,000 (January 2025)',
+    medianPrice: '$875,000',
     lotSizes: '12,000 sq ft – 5+ acres',
     homeSizes: '2,000 – 6,000+ sq ft',
   },

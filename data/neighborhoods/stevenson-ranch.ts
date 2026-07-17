@@ -128,7 +128,7 @@ export const stevensonRanch: Neighborhood = {
     {
       question: 'What are the average home prices in Stevenson Ranch, CA?',
       answer:
-        'Stevenson Ranch is Santa Clarita\'s most upscale community with home prices ranging from $850,000 to $2.5M+ for single-family homes and $650,000 to $950,000 for townhomes. Single-family homes typically range from $850,000 to $2.5M (median $1.3M), while luxury townhomes range from $650,000 to $950,000 (median $800,000) as of January 2025. The premium pricing reflects gated security, The Centre resort-style amenities, award-winning schools (West Ranch High 9/10, Old Orchard Elementary 10/10), meticulously maintained landscapes, and strict architectural standards that protect property values. Buyers seeking prestige, privacy, and refined living accept the premium for the lifestyle and security Stevenson Ranch delivers.',
+        'Stevenson Ranch is Santa Clarita\'s most upscale community with home prices ranging from $850,000 to $2.5M+ for single-family homes and $650,000 to $950,000 for townhomes. Single-family homes typically range from $850,000 to $2.5M, while luxury townhomes range from $650,000 to $950,000. The premium pricing reflects gated security, The Centre resort-style amenities, award-winning schools (West Ranch High 9/10, Old Orchard Elementary 10/10), meticulously maintained landscapes, and strict architectural standards that protect property values. Buyers seeking prestige, privacy, and refined living accept the premium for the lifestyle and security Stevenson Ranch delivers.',
     },
     {
       question: 'How are the schools in Stevenson Ranch?',

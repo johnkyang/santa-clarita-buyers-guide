@@ -20,7 +20,7 @@ North Lake feeds into Castaic's school system — Live Oak Elementary (8/10) is 
   quickFacts: {
     location: 'Castaic (North Lake area), Santa Clarita',
     hoaFee: '$0–$75/month (most have minimal or no HOA)',
-    medianPrice: '$735,000 (January 2025)',
+    medianPrice: '$735,000',
     lotSizes: '7,000 – 18,000 sq ft',
     homeSizes: '1,800 – 4,000 sq ft',
   },

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/pelona-hills' },
   title: 'Pelona Hills — New Homes in Sand Canyon, Santa Clarita | Pelona Hills',
   description:
-    'Pelona Hills by Intracorp Homes: 119 new single-family homes in Sand Canyon, Santa Clarita. 1,830–2,191 sq ft · No Mello-Roos · 360° views · Grand Opening March 28, 2026. Get pre-approval info from John Yang.',
+    'Pelona Hills by Intracorp Homes: 119 new single-family homes in Sand Canyon, Santa Clarita. 1,830–2,191 sq ft · No Mello-Roos · 360° views · Now selling. Get pre-approval info from John Yang.',
   keywords: [
     'Pelona Hills Santa Clarita',
     'new homes Sand Canyon Canyon Country',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pelona Hills — New Homes in Sand Canyon, Santa Clarita',
     description:
-      '119 new single-family homes with 360° valley views, no Mello-Roos, and Metrolink access. Grand Opening March 28, 2026.',
+      '119 new single-family homes with 360° valley views, no Mello-Roos, and Metrolink access. Now selling in Sand Canyon.',
     type: 'website',
   },
 }
@@ -78,7 +78,7 @@ const homeDetails = [
   { label: 'HOA', value: 'Yes (private streets + landscaping)' },
   { label: 'Architecture', value: 'Early California Style' },
   { label: 'Builder', value: 'Intracorp Homes' },
-  { label: 'Status', value: 'Under Construction — Opening Mar 28' },
+  { label: 'Status', value: 'Now Selling' },
 ]
 
 const pros = [
@@ -113,7 +113,7 @@ export default function PelonaHillsPage() {
           <div className="flex flex-wrap gap-3 mb-8">
             <span className="inline-flex items-center gap-1.5 bg-gold-700/20 border border-gold-700/40 text-gold-700 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">
               <span className="w-1.5 h-1.5 rounded-full bg-gold-700 animate-pulse" />
-              Grand Opening — March 28, 2026
+              Now Selling in Sand Canyon
             </span>
             <span className="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 text-white/80 text-xs font-semibold px-4 py-1.5 rounded-full">
               <MapPin className="w-3 h-3" />
@@ -300,7 +300,7 @@ export default function PelonaHillsPage() {
                 Ready to Buy at<br />Pelona Hills?
               </h2>
               <p className="text-white/70 text-lg leading-relaxed mb-8">
-                Contact John Yang — a local Santa Clarita buyer specialist — to walk through your pre-approval options, understand total monthly costs with HOA included, and get the details you need before the Grand Opening on March 28.
+                Contact John Yang — a local Santa Clarita buyer specialist — to walk through your pre-approval options, understand total monthly costs with HOA included, and get the details you need before you tour.
               </p>
 
               <div className="space-y-4 mb-8">
@@ -392,7 +392,7 @@ export default function PelonaHillsPage() {
             Know Your Numbers Before You Tour
           </h2>
           <p className="text-slate-600 mb-8">
-            Run your exact buying power in 2 minutes — factoring in your income, down payment, and HOA fees. Walk into the Grand Opening knowing your real price range.
+            Run your exact buying power in 2 minutes — factoring in your income, down payment, and HOA fees. Tour Pelona Hills knowing your real price range.
           </p>
           <Link
             href="/buying-power"

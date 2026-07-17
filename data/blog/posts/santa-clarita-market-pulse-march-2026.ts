@@ -182,9 +182,9 @@ CalHFA has signaled that the Dream For All shared appreciation program will reop
 
 [Check your DPA eligibility →](/dpa-checker)
 
-### Pelona Hills — Intracorp Homes Grand Opening March 28
+### Pelona Hills — Intracorp Homes (Sand Canyon)
 
-The new Pelona Hills community in Sand Canyon (off Placerita Canyon Road) holds its Grand Opening on March 28, 2026. Single-family detached homes from Intracorp Homes; no Mello-Roos. Contact John Yang at (818) 445-6354 for information.
+The new Pelona Hills community in Sand Canyon (off Placerita Canyon Road) is now selling. Single-family detached homes from Intracorp Homes; no Mello-Roos. Contact John Yang at (818) 445-6354 for information.
 
 [Learn more about Pelona Hills →](/pelona-hills)
 

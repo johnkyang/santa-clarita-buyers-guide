@@ -16,7 +16,7 @@ export const valenciaWestridge: Subdivision = {
   quickFacts: {
     location: 'North Valencia, Santa Clarita',
     hoaFee: '$150-$250/month (varies by sub-association)',
-    medianPrice: '$1,050,000 (January 2025)',
+    medianPrice: '$1,050,000',
     lotSizes: '5,000 - 9,000 sq ft',
     homeSizes: '1,800 - 4,200 sq ft',
   },

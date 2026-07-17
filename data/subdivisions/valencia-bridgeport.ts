@@ -16,7 +16,7 @@ export const valenciaBridgeport: Subdivision = {
   quickFacts: {
     location: 'North Valencia, Santa Clarita',
     hoaFee: '$75-$125/month',
-    medianPrice: '$875,000 (January 2025)',
+    medianPrice: '$875,000',
     lotSizes: '5,000 - 8,500 sq ft',
     homeSizes: '1,600 - 3,500 sq ft',
   },

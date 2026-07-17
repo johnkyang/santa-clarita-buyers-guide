@@ -20,7 +20,7 @@ Stetson Ranch's location provides excellent 14 Freeway access for commuters whil
   quickFacts: {
     location: 'Canyon Country, Santa Clarita',
     hoaFee: '$75–$130/month',
-    medianPrice: '$785,000 (January 2025)',
+    medianPrice: '$785,000',
     lotSizes: '5,500 – 9,500 sq ft',
     homeSizes: '2,000 – 3,800 sq ft',
   },

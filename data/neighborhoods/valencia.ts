@@ -126,7 +126,7 @@ export const valencia: Neighborhood = {
     {
       question: 'What are the average home prices in Valencia, CA?',
       answer:
-        'Valencia home prices range from $500,000 for townhomes to $2.5M+ for custom estates. Single-family homes typically range from $650,000 to $1.5M (median $850,000), townhomes from $500,000 to $750,000 (median $625,000), and condos from $400,000 to $650,000 (median $525,000) as of January 2025. Prices vary significantly by neighborhood—Westridge and Northbridge command premium prices for hillside views and newer construction, while Valencia Meadows and Valencia Greens offer more affordable entry points.',
+        'Valencia home prices range from $500,000 for townhomes to $2.5M+ for custom estates. Single-family homes typically range from $650,000 to $1.5M, townhomes from $500,000 to $750,000, and condos from $400,000 to $650,000. Prices vary significantly by neighborhood—Westridge and Northbridge command premium prices for hillside views and newer construction, while Valencia Meadows and Valencia Greens offer more affordable entry points.',
     },
     {
       question: 'How are the schools in Valencia?',

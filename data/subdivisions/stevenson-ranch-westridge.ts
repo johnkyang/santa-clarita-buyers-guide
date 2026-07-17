@@ -20,7 +20,7 @@ Like all Stevenson Ranch communities, Westridge residents have exclusive access 
   quickFacts: {
     location: 'Stevenson Ranch, Santa Clarita',
     hoaFee: '$175–$310/month',
-    medianPrice: '$995,000 (January 2025)',
+    medianPrice: '$995,000',
     lotSizes: '6,000 – 10,500 sq ft',
     homeSizes: '2,000 – 3,800 sq ft',
   },
