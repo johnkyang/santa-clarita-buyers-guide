@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getNeighborhoodBySlug, getNeighborhoodSlugs } from '@/data/neighborhoods'
 import { getSubdivisionsByNeighborhood } from '@/data/subdivisions'
+import { subdivisionPriceRange } from '@/lib/pricing'
 import { NeighborhoodHero } from '@/components/neighborhoods/neighborhood-hero'
 import { NeighborhoodOverview } from '@/components/neighborhoods/neighborhood-overview'
 import { NeighborhoodSchools } from '@/components/neighborhoods/neighborhood-schools'
@@ -125,7 +126,7 @@ export default function NeighborhoodPage({ params }: NeighborhoodPageProps) {
                         <div className="flex items-start justify-between mb-2">
                           <Home className="w-6 h-6 text-navy-700" />
                           <Badge className="bg-navy-700 text-white">
-                            {subdivision.quickFacts.medianPrice}
+                            {subdivisionPriceRange(subdivision)}
                           </Badge>
                         </div>
                         <CardTitle className="text-2xl group-hover:text-navy-700 transition-colors">

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getSubdivisionBySlug, getSubdivisionSlugs, getSubdivisionsByNeighborhood } from '@/data/subdivisions'
+import { subdivisionPriceRange } from '@/lib/pricing'
 import { Breadcrumbs } from '@/components/shared/breadcrumbs'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -69,6 +70,8 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
   const relatedSubdivisions = getSubdivisionsByNeighborhood(params.slug)
     .filter((s) => s.slug !== subdivision.slug)
     .slice(0, 3)
+
+  const priceRange = subdivisionPriceRange(subdivision)
 
   return (
     <div>
@@ -147,10 +150,10 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
             <Card className="border-2">
               <CardHeader className="pb-3">
                 <DollarSign className="w-5 h-5 text-[#0f1f3d] mb-2" />
-                <CardTitle className="text-sm font-medium text-gray-600">Median Price</CardTitle>
+                <CardTitle className="text-sm font-medium text-gray-600">Price Range</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-lg font-semibold">{subdivision.quickFacts.medianPrice}</p>
+                <p className="text-lg font-semibold">{priceRange}</p>
               </CardContent>
             </Card>
             <Card className="border-2">
@@ -557,8 +560,8 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
                 <h3 className="text-xl font-bold text-gray-900">Can You Afford {subdivision.name}?</h3>
               </div>
               <p className="text-gray-600 mb-5 leading-relaxed">
-                Homes in {subdivision.name} have a median price of{' '}
-                <strong className="text-[#0f1f3d]">{subdivision.quickFacts.medianPrice}</strong>.
+                Homes in {subdivision.name} are typically priced from{' '}
+                <strong className="text-[#0f1f3d]">{priceRange}</strong>.
                 Most buyers discover their real budget is different from what they expected — use our
                 free calculator to find your exact number before you fall in love with a home.
               </p>
@@ -702,7 +705,7 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
                     </CardHeader>
                     <CardContent>
                       <div className="space-y-2 text-sm">
-                        <p><strong>Median Price:</strong> {related.quickFacts.medianPrice}</p>
+                        <p><strong>Price Range:</strong> {subdivisionPriceRange(related)}</p>
                         <p><strong>Home Sizes:</strong> {related.quickFacts.homeSizes}</p>
                       </div>
                     </CardContent>
