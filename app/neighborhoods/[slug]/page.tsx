@@ -175,7 +175,7 @@ export default function NeighborhoodPage({ params }: NeighborhoodPageProps) {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
-                New Construction — Grand Opening March 28, 2026
+                New Construction — Now Selling
               </div>
               <div className="grid lg:grid-cols-2 gap-10 items-center">
                 <div>
@@ -207,7 +207,7 @@ export default function NeighborhoodPage({ params }: NeighborhoodPageProps) {
                 <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl p-8 text-white">
                   <h3 className="text-xl font-bold mb-4 text-amber-400">Get Pre-Approval Info</h3>
                   <p className="text-white/70 text-sm leading-relaxed mb-6">
-                    Contact John Yang before the Grand Opening to understand your buying power, total monthly cost with HOA included, and how to position your offer.
+                    Contact John Yang to understand your buying power, total monthly cost with HOA included, and how to position your offer.
                   </p>
                   <a
                     href="tel:8184456354"

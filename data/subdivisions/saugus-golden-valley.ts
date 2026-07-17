@@ -16,7 +16,7 @@ export const saugusGoldenValley: Subdivision = {
   quickFacts: {
     location: 'Saugus, Santa Clarita',
     hoaFee: '$50-$100/month (varies)',
-    medianPrice: '$795,000 (January 2025)',
+    medianPrice: '$795,000',
     lotSizes: '5,500 - 9,000 sq ft',
     homeSizes: '1,800 - 3,800 sq ft',
   },

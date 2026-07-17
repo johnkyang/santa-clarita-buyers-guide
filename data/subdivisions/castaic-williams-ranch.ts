@@ -20,7 +20,7 @@ Williams Ranch is positioned to benefit from Castaic's continued growth and impr
   quickFacts: {
     location: 'Castaic, Santa Clarita',
     hoaFee: '$130–$225/month',
-    medianPrice: '$810,000 (January 2025)',
+    medianPrice: '$810,000',
     lotSizes: '5,500 – 9,000 sq ft',
     homeSizes: '2,100 – 4,000 sq ft',
   },

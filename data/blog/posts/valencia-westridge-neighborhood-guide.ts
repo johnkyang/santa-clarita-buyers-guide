@@ -30,7 +30,7 @@ Westridge is one of Valencia's most desirable master-planned communities, offeri
 | **Established** | 1990s |
 | **Total Homes** | ~2,100 residences |
 | **HOA Fee** | $150-$250/month (varies by sub-association) |
-| **Median Home Price** | $1,050,000 (January 2025) |
+| **Price Tier** | Premium (upper end of the Valencia range) |
 | **Lot Sizes** | 5,000 - 9,000 sq ft |
 | **Home Sizes** | 1,800 - 4,200 sq ft |
 
@@ -169,7 +169,7 @@ Westridge HOA hosts regular community events:
 - Mature trees throughout
 - Well-maintained appearance
 
-## Current Market Insights (January 2025)
+## Current Market Insights
 
 ### Recent Sales Activity
 
@@ -335,6 +335,6 @@ Westridge represents the best of Valencia living: excellent schools, resort amen
 
 ---
 
-*Market data current as of January 2025. Home prices and inventory subject to change. Consult with a real estate professional for current market conditions.*
+*Home prices and inventory change frequently. Consult a real estate professional for current market conditions.*
   `.trim(),
 }

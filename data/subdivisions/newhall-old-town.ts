@@ -16,7 +16,7 @@ export const newhallOldTown: Subdivision = {
   quickFacts: {
     location: 'Downtown Newhall, Santa Clarita',
     hoaFee: 'Minimal or None (most properties)',
-    medianPrice: '$725,000 (January 2025)',
+    medianPrice: '$725,000',
     lotSizes: '4,000 - 10,000 sq ft',
     homeSizes: '1,200 - 2,800 sq ft',
   },

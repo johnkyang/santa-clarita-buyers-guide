@@ -22,7 +22,7 @@ export const mainNavigation: NavSection[] = [
       {
         name: '🏡 Pelona Hills — New Homes',
         href: '/pelona-hills',
-        description: 'New construction in Sand Canyon · No Mello-Roos · Grand Opening Mar 28',
+        description: 'New construction in Sand Canyon · No Mello-Roos · Now selling',
       },
       {
         name: 'Valencia',

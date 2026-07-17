@@ -128,7 +128,7 @@ export const castaic: Neighborhood = {
     {
       question: 'What are the average home prices in Castaic, CA?',
       answer:
-        'Castaic offers exceptional lakeside living value with home prices ranging from $350,000 for condos to $1.2M+ for custom lakeside estates. Single-family homes typically range from $550,000 to $1.2M (median $750,000), townhomes from $450,000 to $700,000 (median $575,000), and condos from $350,000 to $550,000 (median $450,000) as of January 2025. Castaic homes are typically $150,000-$300,000 less expensive than comparable Valencia properties while offering significantly larger lots (8,000-20,000+ sq ft common), stunning lake and mountain views, and outdoor recreation lifestyle that urban communities simply cannot match—making it ideal for nature lovers, boating enthusiasts, and value-conscious buyers.',
+        'Castaic offers exceptional lakeside living value with home prices ranging from $350,000 for condos to $1.2M+ for custom lakeside estates. Single-family homes typically range from $550,000 to $1.2M, townhomes from $450,000 to $700,000, and condos from $350,000 to $550,000. Castaic homes are typically $150,000-$300,000 less expensive than comparable Valencia properties while offering significantly larger lots (8,000-20,000+ sq ft common), stunning lake and mountain views, and outdoor recreation lifestyle that urban communities simply cannot match—making it ideal for nature lovers, boating enthusiasts, and value-conscious buyers.',
     },
     {
       question: 'How are the schools in Castaic?',

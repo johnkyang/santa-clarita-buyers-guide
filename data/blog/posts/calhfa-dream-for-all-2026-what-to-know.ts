@@ -186,7 +186,7 @@ If the lottery doesn't select you, don't give up! You have options:
 
 ## Your Action Plan for 2026
 
-### This Month (January 2025)
+### Recent Program Updates
 - [ ] Gather parent information
 - [ ] Check credit score (aim for 680+)
 - [ ] Start saving for down payment
@@ -226,6 +226,6 @@ The Dream For All program can make homeownership possible for first-generation b
 
 ---
 
-*Information current as of January 2025. Program details subject to change. Consult with a CalHFA-approved lender for personalized guidance.*
+*Program details change frequently — verify current terms and funding status with a CalHFA-approved lender before applying.*
   `.trim(),
 }

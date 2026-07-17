@@ -20,7 +20,7 @@ East Castaic's position on the eastern side of the community provides easy acces
   quickFacts: {
     location: 'East Castaic, Santa Clarita',
     hoaFee: '$0–$65/month (most minimal or none)',
-    medianPrice: '$695,000 (January 2025)',
+    medianPrice: '$695,000',
     lotSizes: '7,500 – 16,000 sq ft',
     homeSizes: '1,700 – 3,500 sq ft',
   },

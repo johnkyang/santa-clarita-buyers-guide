@@ -20,7 +20,7 @@ The neighborhood feeds into Stevenson Ranch's crown jewel schools: Old Orchard E
   quickFacts: {
     location: 'Stevenson Ranch, Santa Clarita',
     hoaFee: '$200–$350/month',
-    medianPrice: '$1,100,000 (January 2025)',
+    medianPrice: '$1,100,000',
     lotSizes: '6,500 – 12,000 sq ft',
     homeSizes: '2,200 – 4,200 sq ft',
   },
