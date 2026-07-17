@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms-of-service' },
   title: 'Terms of Service | Santa Clarita Buyers Guide',
   description: 'Terms of Service for Santa Clarita Buyers Guide',
 };

@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   }
 
   return {
+    alternates: { canonical: `/blog/${params.slug}` },
     title: post.title,
     description: post.metaDescription,
     keywords: post.keywords,
@@ -220,7 +221,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
             </Link>
-            <Link href="/guides/first-time-buyer">
+            <Link href="/first-time-buyer-guide">
               <Button
                 size="lg"
                 variant="outline"

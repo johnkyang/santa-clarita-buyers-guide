@@ -23,6 +23,25 @@ const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
 
+  // Permanent (301) redirects consolidating cannibalized duplicate URLs onto a
+  // single canonical page per query. See SEO_MASTER_PLAN.md "Redirect map".
+  async redirects() {
+    return [
+      {
+        // Duplicate first-time-buyer guide (no unique title, stale 2025 copy).
+        source: '/guides/first-time-buyer',
+        destination: '/first-time-buyer-guide',
+        statusCode: 301,
+      },
+      {
+        // Orphaned duplicate of the DPA page; keep the nav-linked URL as survivor.
+        source: '/down-payment-assistance-programs',
+        destination: '/down-payment-assistance',
+        statusCode: 301,
+      },
+    ];
+  },
+
   // Header optimizations for better caching and security
   async headers() {
     return [

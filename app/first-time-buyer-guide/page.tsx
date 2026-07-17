@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { FirstTimeBuyerGuideClient } from './first-time-buyer-guide-client'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/first-time-buyer-guide' },
   title: 'First-Time Home Buyer Guide — Santa Clarita 2026 | Step-by-Step',
   description:
     'The complete first-time buyer guide for Santa Clarita. From pre-approval to closing day: how mortgages work, what things cost, and how to avoid the mistakes most buyers make.',

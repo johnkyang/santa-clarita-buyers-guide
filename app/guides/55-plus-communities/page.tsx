@@ -11,6 +11,7 @@ import { RelatedNeighborhoods } from '@/components/shared/related-neighborhoods'
 import { DollarSign, Home } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/guides/55-plus-communities' },
   title: fiftyFivePlusGuide.title,
   description: fiftyFivePlusGuide.metaDescription,
   keywords: fiftyFivePlusGuide.keywords,
@@ -109,7 +110,7 @@ export default function FiftyFivePlusGuidePage() {
           {
             title: 'First-Time Home Buyer Guide',
             description: 'Downsizing or buying for the first time? Learn the home buying process step-by-step',
-            href: '/guides/first-time-buyer',
+            href: '/first-time-buyer-guide',
             icon: <Home className="h-5 w-5 text-white" />,
           },
         ]}

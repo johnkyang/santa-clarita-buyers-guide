@@ -1,9 +1,12 @@
 import { MetadataRoute } from 'next'
 import { neighborhoods } from '@/data/neighborhoods'
+import { getSubdivisionSlugs } from '@/data/subdivisions'
 import { guides } from '@/data/guides'
 import { neighborhoodComparisons } from '@/data/comparisons/neighborhood-comparisons'
 import { buyerTypeGuides } from '@/data/buyer-types/buyer-type-guides'
 import { getAllPosts } from '@/data/blog'
+import { blogCategories } from '@/data/blog/categories'
+import { getAllResources } from '@/data/resources'
 import { siteConfig } from '@/config/site'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -35,12 +38,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
-    {
-      url: `${baseUrl}/guides/first-time-buyer`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1.0,
-    },
+    // NOTE: /guides/first-time-buyer and /down-payment-assistance-programs are
+    // intentionally omitted — they 301 to their canonical survivors (see next.config.mjs).
     {
       url: `${baseUrl}/down-payment-assistance`,
       lastModified: new Date(),
@@ -48,10 +47,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/down-payment-assistance-programs`,
+      url: `${baseUrl}/blog`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
-      priority: 0.9,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/pelona-hills`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
     },
     {
       url: `${baseUrl}/get-pre-approved`,
@@ -123,12 +134,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }))
 
+  // Dynamic subdivision pages (/neighborhoods/[slug]/[subdivision])
+  const subdivisionPages: MetadataRoute.Sitemap = getSubdivisionSlugs().map(
+    ({ parentNeighborhood, slug }) => ({
+      url: `${baseUrl}/neighborhoods/${parentNeighborhood}/${slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })
+  )
+
   // Dynamic guide pages
   const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
     url: `${baseUrl}/guides/${guide.slug}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.8,
+  }))
+
+  // Blog category pages (/blog/category/[category])
+  const blogCategoryPages: MetadataRoute.Sitemap = blogCategories.map((category) => ({
+    url: `${baseUrl}/blog/category/${category.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.6,
+  }))
+
+  // Resource detail pages (/resources/[id])
+  const resourcePages: MetadataRoute.Sitemap = getAllResources().map((resource) => ({
+    url: `${baseUrl}/resources/${resource.id}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
   }))
 
   // Programmatic comparison pages
@@ -155,5 +192,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }))
 
-  return [...staticPages, ...neighborhoodPages, ...guidePages, ...comparisonPages, ...buyerTypePages, ...blogPages]
+  return [
+    ...staticPages,
+    ...neighborhoodPages,
+    ...subdivisionPages,
+    ...guidePages,
+    ...blogCategoryPages,
+    ...comparisonPages,
+    ...buyerTypePages,
+    ...blogPages,
+    ...resourcePages,
+  ]
 }

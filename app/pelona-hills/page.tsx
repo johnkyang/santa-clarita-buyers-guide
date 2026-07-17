@@ -15,6 +15,7 @@ import {
 import { PelonaHillsLeadForm } from './pelona-hills-client'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/pelona-hills' },
   title: 'Pelona Hills — New Homes in Sand Canyon, Santa Clarita | Pelona Hills',
   description:
     'Pelona Hills by Intracorp Homes: 119 new single-family homes in Sand Canyon, Santa Clarita. 1,830–2,191 sq ft · No Mello-Roos · 360° views · Grand Opening March 28, 2026. Get pre-approval info from John Yang.',

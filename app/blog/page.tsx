@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button'
 import { Calendar, Clock, ArrowRight, BookOpen } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/blog' },
   title: 'Santa Clarita Real Estate Blog | Market Updates & Buying Tips',
   description: 'Expert insights on Santa Clarita real estate, market trends, neighborhood guides, and home buying tips. Stay informed about the SCV housing market.',
   keywords: [

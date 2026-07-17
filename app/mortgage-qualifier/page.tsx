@@ -4,6 +4,7 @@ import { Calculator, CheckCircle, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/mortgage-qualifier' },
   title: 'Mortgage Qualifying Calculator | Santa Clarita Buyers Guide',
   description: 'Use our interactive mortgage qualifying calculator to see how much home you can afford in Santa Clarita. Get real-time DTI calculations and qualification status.',
   openGraph: {

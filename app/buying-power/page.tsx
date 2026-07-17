@@ -3,6 +3,7 @@ import { BuyingPowerCalculator } from '@/components/BuyingPowerCalculator'
 import { Calculator } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/buying-power' },
   title: 'Buying Power Calculator | Santa Clarita Home Buyers Guide',
   description:
     'Calculate how much home you can afford in Santa Clarita. Free mortgage calculator with accurate DTI, PMI, and payment estimates. Get your buying power in seconds.',

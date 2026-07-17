@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { QuizClient } from './quiz-client'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/neighborhood-quiz' },
   title: 'Find Your Perfect Santa Clarita Neighborhood | Free 2-Min Quiz',
   description:
     'Answer 5 quick questions about your budget, lifestyle, and priorities — we\'ll match you to your ideal Santa Clarita neighborhood. Free, no sign-up required.',

@@ -67,7 +67,7 @@ export const mainNavigation: NavSection[] = [
       },
       {
         name: 'First-Time Home Buyer',
-        href: '/guides/first-time-buyer',
+        href: '/first-time-buyer-guide',
         description: 'Complete guide with affordability calculator & assistance programs',
       },
       {
@@ -182,7 +182,7 @@ export const footerNavigation = {
   ],
   guides: [
     { name: 'First-Time Buyer Guide 2026', href: '/first-time-buyer-guide' },
-    { name: 'First-Time Home Buyer Guide', href: '/guides/first-time-buyer' },
+    { name: 'First-Time Home Buyer Guide', href: '/first-time-buyer-guide' },
     { name: 'Down Payment Assistance', href: '/down-payment-assistance' },
     { name: 'Resale Home Guide', href: '/guides/resale' },
     { name: 'New Construction Guide', href: '/guides/new-construction' },

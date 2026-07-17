@@ -11,6 +11,7 @@ import { RelatedNeighborhoods } from '@/components/shared/related-neighborhoods'
 import { Users, Home, Building } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/guides/reverse-mortgage' },
   title: reverseMortgageGuide.title,
   description: reverseMortgageGuide.metaDescription,
   keywords: reverseMortgageGuide.keywords,
