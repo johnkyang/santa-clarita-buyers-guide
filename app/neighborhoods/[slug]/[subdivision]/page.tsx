@@ -80,8 +80,8 @@ export default function SubdivisionPage({ params }: SubdivisionPageProps) {
               src={subdivision.heroImage}
               alt={`${subdivision.name} ${subdivision.parentNeighborhoodName}`}
               fill
+              sizes="100vw"
               className="object-cover"
-              priority
             />
           </div>
         )}
