@@ -17,7 +17,11 @@ export interface LocalBusinessSchemaProps {
 export function generateLocalBusinessSchema(props?: LocalBusinessSchemaProps) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'RealEstateAgent',
+    // NOT RealEstateAgent: this site is an independent education/marketing resource
+    // (Kailei Media), not a licensed brokerage — the previous RealEstateAgent type
+    // contradicted the footer disclosure. ProfessionalService keeps the valid
+    // LocalBusiness properties (geo, hours, areaServed) without implying licensure.
+    '@type': 'ProfessionalService',
     '@id': `${props?.url || siteConfig.url}/#organization`,
     name: props?.name || siteConfig.name,
     description: props?.description || siteConfig.description,
@@ -89,38 +93,38 @@ export function generateLocalBusinessSchema(props?: LocalBusinessSchemaProps) {
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Real Estate Services',
+      name: 'Home Buyer Education & Resources',
       itemListElement: [
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'First-Time Home Buyer Assistance',
-            description: 'Comprehensive guidance for first-time home buyers in Santa Clarita',
+            name: 'First-Time Home Buyer Guidance',
+            description: 'Educational guidance for first-time home buyers in Santa Clarita',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Down Payment Assistance Programs',
-            description: 'CalHFA Dream For All, CalHFA MyHome, GSFA programs',
+            name: 'Down Payment Assistance Information',
+            description: 'Educational resources on CalHFA Dream For All, CalHFA MyHome, and GSFA programs',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'New Construction Homes',
-            description: 'Find and purchase brand-new homes in Santa Clarita',
+            name: 'New Construction Guidance',
+            description: 'Educational guidance on brand-new homes in Santa Clarita',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Resale Homes',
-            description: 'Navigate the existing home market in Santa Clarita',
+            name: 'Resale Home Guidance',
+            description: 'Educational guidance on the existing home market in Santa Clarita',
           },
         },
         {
@@ -164,6 +168,28 @@ export function generateLocalBusinessSchema(props?: LocalBusinessSchemaProps) {
       'New Construction',
       'Senior Living Communities',
     ],
+  }
+}
+
+// ============================================
+// 1b. WebSite Schema (site identity)
+// ============================================
+// No `potentialAction`/SearchAction is included because the site has no on-site
+// search — declaring a searchbox that doesn't exist would be invalid.
+export function generateWebsiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${siteConfig.url}/#website`,
+    name: siteConfig.name,
+    url: siteConfig.url,
+    description: siteConfig.description,
+    publisher: {
+      '@type': 'Organization',
+      name: 'Kailei Media',
+      url: siteConfig.url,
+    },
+    inLanguage: 'en-US',
   }
 }
 
@@ -301,12 +327,14 @@ export function generateSchoolSchema(props: SchoolSchemaProps) {
       addressRegion: 'CA',
       addressCountry: 'US',
     },
+    // A GreatSchools 1-10 score is NOT a review aggregate. Emitting it as
+    // AggregateRating (with no reviewCount) is invalid/misleading structured data
+    // and risks a manual action. Represent it as a plain additionalProperty instead.
     ...(school.rating && {
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: school.rating.toString(),
-        bestRating: '10',
-        worstRating: '1',
+      additionalProperty: {
+        '@type': 'PropertyValue',
+        name: 'GreatSchools Rating',
+        value: `${school.rating}/10`,
       },
     }),
   }))
@@ -478,7 +506,7 @@ export function generateServiceSchema(props: ServiceSchemaProps) {
     name: props.name,
     description: props.description,
     provider: {
-      '@type': 'RealEstateAgent',
+      '@type': 'Organization',
       name: siteConfig.name,
       url: siteConfig.url,
     },

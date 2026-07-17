@@ -3,16 +3,17 @@
 import { useRef, useEffect, useState } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { siteStats } from '@/config/site'
 
 // ─── Counter Hook ─────────────────────────────────────────────
+// Initializes to the real target so server-rendered HTML (and no-JS crawlers)
+// show the actual numbers — not 0. On the client, once scrolled into view, it
+// animates from 0 up to target for the visual count-up effect.
 function useCounter(target: number, duration = 1800, started = false) {
-  const [value, setValue] = useState(0)
+  const [value, setValue] = useState(target)
 
   useEffect(() => {
-    if (!started || target === 0) {
-      setValue(target)
-      return
-    }
+    if (!started || target === 0) return
     const startTime = performance.now()
     function easeOutQuart(t: number) { return 1 - Math.pow(1 - t, 4) }
     function tick(now: number) {
@@ -20,6 +21,7 @@ function useCounter(target: number, duration = 1800, started = false) {
       setValue(Math.round(target * easeOutQuart(progress)))
       if (progress < 1) requestAnimationFrame(tick)
     }
+    setValue(0)
     requestAnimationFrame(tick)
   }, [started, target, duration])
 
@@ -27,11 +29,12 @@ function useCounter(target: number, duration = 1800, started = false) {
 }
 
 // ─── Stats Data ───────────────────────────────────────────────
+// Counts come from config/site.ts so hero + trust-signals never disagree.
 const STATS = [
-  { target: 7,   prefix: '',  suffix: '',  label: 'Free Buyer Guides',              display: null },
-  { target: 6,   prefix: '',  suffix: '',  label: 'Neighborhoods Analyzed',         display: null },
-  { target: 0,   prefix: '$', suffix: '',  label: 'Cost to You. Ever.',             display: '$0' },
-  { target: 100, prefix: '',  suffix: '%', label: 'Independent. No Agent Pressure.', display: null },
+  { target: siteStats.guides,        prefix: '',  suffix: '',  label: 'Free Buyer Guides',              display: null },
+  { target: siteStats.neighborhoods, prefix: '',  suffix: '',  label: 'Neighborhoods Analyzed',         display: null },
+  { target: 0,                       prefix: '$', suffix: '',  label: 'Cost to You. Ever.',             display: '$0' },
+  { target: 100,                     prefix: '',  suffix: '%', label: 'Independent. No Agent Pressure.', display: null },
 ]
 
 function StatItem({ stat, started, index }: { stat: typeof STATS[0]; started: boolean; index: number }) {
