@@ -6,7 +6,6 @@ import { post as inspectionIssues } from './posts/home-inspection-issues-santa-c
 import { post as under50kOutOfPocket } from './posts/buy-santa-clarita-home-under-50k-out-of-pocket'
 // Market Pulse series
 import { post as marketPulseMarch2026 } from './posts/santa-clarita-market-pulse-march-2026'
-import { post as januaryMarketReport } from './posts/santa-clarita-market-report-january-2025'
 import { post as dreamForAll2026 } from './posts/calhfa-dream-for-all-2026-what-to-know'
 import { post as valenciaWestridge } from './posts/valencia-westridge-neighborhood-guide'
 import { post as bestNeighborhoodsFamilies } from './posts/best-neighborhoods-santa-clarita-families-2026'
@@ -85,7 +84,6 @@ export const blogPosts: BlogPost[] = [
   dpaPrograms2026,
   valenciaWestridge,
   dreamForAll2026,
-  januaryMarketReport,
 ]
 
 export function getAllPosts(): BlogPost[] {

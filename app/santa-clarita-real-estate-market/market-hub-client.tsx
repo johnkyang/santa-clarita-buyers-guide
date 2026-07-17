@@ -145,14 +145,6 @@ const marketPosts = [
     tag: 'Latest',
     tagColor: 'bg-[#10b981]/10 text-[#10b981]',
   },
-  {
-    title: 'Santa Clarita Housing Market Report — January 2025',
-    excerpt: 'How the market entered 2025 and what trends carried into the new year.',
-    href: '/blog/santa-clarita-market-report-january-2025',
-    date: 'January 1, 2025',
-    tag: 'Archive',
-    tagColor: 'bg-gray-100 text-gray-500',
-  },
 ]
 
 const relatedPosts = [
